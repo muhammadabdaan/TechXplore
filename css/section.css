@@ -23,7 +23,7 @@
     max-width: 600px;
 }
 
-.hero button {
+ .hero button {
     margin-top: 20px;
     padding: 12px 28px;
 
@@ -39,7 +39,7 @@
 
 .hero button:hover {
     background: #1d4ed8;
-}
+} 
 
 /* Courses Section */
 
