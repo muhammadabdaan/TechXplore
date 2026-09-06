@@ -1494,7 +1494,7 @@
 
 .about-features {
     padding: 90px 8%;
-    background: #061a33;
+    background: white;
     color: white;
 }
 
@@ -1516,10 +1516,11 @@
 .features-heading h2 {
     font-size: 38px;
     margin: 12px 0 15px;
+    color: black;
 }
 
 .features-heading p {
-    color: #cbd5e1;
+    color: black;
     font-size: 16px;
     line-height: 1.7;
 }
