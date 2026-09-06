@@ -4,22 +4,4 @@
       box-sizing: border-box;
       font-family: Arial, sans-serif;
     }
-.hero-wrapper {
-    min-height: 100vh;
 
-    background:
-        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-        url("https://picsum.photos/1920/1080?random=20");
-    background-size: cover;
-    background-position: center;
-    color: white;
-}
-.digital-marketing-hero {
-    background:
-        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-        url("../images/hero_image.jpg");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-}

@@ -1,13 +1,30 @@
-nav {
+/* nav {
     background: transparent;
-    color: #fff;
     padding: 20px 50px;
-
+    color: #fff;
     display: flex;
     justify-content: space-between;
     align-items: center;
 
     position: relative;
+    z-index: 1000;
+} */
+ nav {
+    background: transparent;
+    padding: 20px 50px;
+
+    color: white;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
     z-index: 1000;
 }
 
