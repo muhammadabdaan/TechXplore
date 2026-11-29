@@ -90,3 +90,35 @@ nav ul li {
 .dropdown:hover .dropdown-menu {
     display: block;
 }
+
+/* TechXplore Moving Light Animation */
+.logo {
+    position: relative;
+    display: inline-block;
+
+    background: linear-gradient(
+        110deg,
+        #ffffff 35%,
+        #80eaff 48%,
+        #ffffff 55%,
+        #ffffff 100%
+    );
+
+    background-size: 250% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: textShine 3s linear infinite;
+}
+
+/* Continuous Moving Shine */
+@keyframes textShine {
+    0% {
+        background-position: 200% center;
+    }
+
+    100% {
+        background-position: -200% center;
+    }
+}
